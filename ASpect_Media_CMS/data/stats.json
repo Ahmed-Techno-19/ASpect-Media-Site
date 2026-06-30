@@ -1,0 +1,36 @@
+{
+  "stats": [
+    {
+      "id": "clients",
+      "value": "0+",
+      "label": {
+        "ar": "عميل سعيد",
+        "en": "Happy Clients"
+      }
+    },
+    {
+      "id": "projects",
+      "value": "0+",
+      "label": {
+        "ar": "مشروع منجز",
+        "en": "Projects Completed"
+      }
+    },
+    {
+      "id": "services_count",
+      "value": "3",
+      "label": {
+        "ar": "خدمة متخصصة",
+        "en": "Specialized Services"
+      }
+    },
+    {
+      "id": "experience",
+      "value": "100%",
+      "label": {
+        "ar": "شغف وإبداع",
+        "en": "Passion & Creativity"
+      }
+    }
+  ]
+}

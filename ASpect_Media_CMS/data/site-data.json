@@ -1,0 +1,170 @@
+{
+  "company": {
+    "name": "ASpect Media",
+    "slogan": {
+      "ar": "نصنع المحتوى الذي يُحدث الفرق",
+      "en": "We Create Content That Makes a Difference"
+    },
+    "description": {
+      "ar": "ASpect Media هي شركة ناشئة متخصصة في التسويق بالمحتوى، الدعاية والإعلام، وصناعة المحتوى الفعال والمؤثر. نساعد العلامات التجارية في بناء حضور رقمي قوي من خلال محتوى يجذب، يؤثر، ويحول.",
+      "en": "ASpect Media is a startup specializing in content marketing, advertising & media, and effective content creation. We help brands build a strong digital presence through content that attracts, influences, and converts."
+    },
+    "email": "mediaaspect0@gmail.com",
+    "phone": "+201033042943",
+    "whatsapp": "+201033042943"
+  },
+  "nav": {
+    "ar": {
+      "home": "الرئيسية",
+      "services": "خدماتنا",
+      "contact": "تواصل معنا",
+      "apply": "احجز خدمتك"
+    },
+    "en": {
+      "home": "Home",
+      "services": "Our Services",
+      "contact": "Contact Us",
+      "apply": "Book a Service"
+    }
+  },
+  "hero": {
+    "title": {
+      "ar": "ASpect Media",
+      "en": "ASpect Media"
+    },
+    "subtitle": {
+      "ar": "نحول أفكارك إلى محتوى يُحدث صدى",
+      "en": "We Turn Your Ideas Into Content That Resonates"
+    },
+    "cta": {
+      "ar": "اكتشف خدماتنا",
+      "en": "Discover Our Services"
+    }
+  },
+  "services": [
+    {
+      "id": "content-marketing",
+      "icon": "📢",
+      "title": {
+        "ar": "التسويق بالمحتوى",
+        "en": "Content Marketing"
+      },
+      "description": {
+        "ar": "استراتيجيات محتوى مدروسة تبني ثقة جمهورك وتزيد من وعيه بعلامتك التجارية عبر منصات متعددة.",
+        "en": "Well-crafted content strategies that build audience trust and increase brand awareness across multiple platforms."
+      }
+    },
+    {
+      "id": "advertising",
+      "icon": "📺",
+      "title": {
+        "ar": "الدعاية والإعلام والإعلان",
+        "en": "Advertising & Media"
+      },
+      "description": {
+        "ar": "حملات إعلانية مبتكرة على وسائل التواصل الاجتماعي والمنصات الرقمية تصل إلى جمهورك المستهدف بدقة.",
+        "en": "Innovative advertising campaigns on social media and digital platforms that precisely reach your target audience."
+      }
+    },
+    {
+      "id": "content-creation",
+      "icon": "✨",
+      "title": {
+        "ar": "صناعة المحتوى الفعال والمؤثر",
+        "en": "Effective & Influential Content Creation"
+      },
+      "description": {
+        "ar": "محتوى بصري ونصي وجذاب يُبرز رسالتك ويحفز تفاعل الجمهور مع علامتك التجارية.",
+        "en": "Visual, textual, and engaging content that highlights your message and stimulates audience engagement with your brand."
+      }
+    }
+  ],
+  "contact": {
+    "title": {
+      "ar": "تواصل معنا",
+      "en": "Contact Us"
+    },
+    "subtitle": {
+      "ar": "نحن هنا لمساعدتك. تواصل معنا الآن",
+      "en": "We are here to help. Reach out to us now"
+    },
+    "form": {
+      "name": {
+        "ar": "الاسم",
+        "en": "Name"
+      },
+      "email": {
+        "ar": "البريد الإلكتروني",
+        "en": "Email"
+      },
+      "message": {
+        "ar": "رسالتك",
+        "en": "Message"
+      },
+      "submit": {
+        "ar": "إرسال",
+        "en": "Send"
+      }
+    }
+  },
+  "apply": {
+    "title": {
+      "ar": "احجز خدمتك",
+      "en": "Book Your Service"
+    },
+    "subtitle": {
+      "ar": "املأ النموذج وسنتواصل معك في أقرب وقت",
+      "en": "Fill out the form and we will contact you as soon as possible"
+    },
+    "form": {
+      "name": {
+        "ar": "الاسم الكامل",
+        "en": "Full Name"
+      },
+      "email": {
+        "ar": "البريد الإلكتروني",
+        "en": "Email"
+      },
+      "phone": {
+        "ar": "رقم الهاتف",
+        "en": "Phone Number"
+      },
+      "service": {
+        "ar": "الخدمة المطلوبة",
+        "en": "Service Required"
+      },
+      "services_list": [
+        {
+          "ar": "التسويق بالمحتوى",
+          "en": "Content Marketing"
+        },
+        {
+          "ar": "الدعاية والإعلام والإعلان",
+          "en": "Advertising & Media"
+        },
+        {
+          "ar": "صناعة المحتوى الفعال والمؤثر",
+          "en": "Effective & Influential Content Creation"
+        },
+        {
+          "ar": "خدمة مخصصة",
+          "en": "Custom Service"
+        }
+      ],
+      "details": {
+        "ar": "تفاصيل الطلب",
+        "en": "Request Details"
+      },
+      "submit": {
+        "ar": "إرسال الطلب",
+        "en": "Submit Request"
+      }
+    }
+  },
+  "footer": {
+    "copyright": {
+      "ar": "جميع الحقوق محفوظة © 2026 ASpect Media",
+      "en": "All Rights Reserved © 2026 ASpect Media"
+    }
+  }
+}

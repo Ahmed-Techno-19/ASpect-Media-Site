@@ -1,0 +1,22 @@
+{
+  "portfolio": [
+    {
+      "id": 1,
+      "title": {
+        "ar": "قريباً",
+        "en": "Coming Soon"
+      },
+      "description": {
+        "ar": "نحن نعمل على مشاريع رائعة. تابعنا لترى أعمالنا قريباً!",
+        "en": "We are working on amazing projects. Follow us to see our work soon!"
+      },
+      "category": "content-marketing",
+      "image": "",
+      "status": "upcoming"
+    }
+  ],
+  "showcase_text": {
+    "ar": "نحن في بداية رحلتنا، وقريباً ستجد هنا أعمالنا المميزة",
+    "en": "We are at the beginning of our journey, and soon you will find our featured work here"
+  }
+}

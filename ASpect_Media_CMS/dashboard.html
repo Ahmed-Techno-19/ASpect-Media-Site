@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASpect Media - Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page">
+  <!-- Header -->
+  <header class="dashboard-header">
+    <div style="display: flex; align-items: center; gap: 15px;">
+      <div class="logo-icon" style="width: 40px; height: 40px; font-size: 1rem;">AM</div>
+      <h1>لوحة التحكم - ASpect Media</h1>
+    </div>
+    <button class="logout-btn">تسجيل الخروج</button>
+  </header>
+
+  <!-- Content -->
+  <div class="dashboard-content">
+    <div class="dashboard-grid">
+      <!-- Sidebar -->
+      <aside class="dashboard-sidebar">
+        <ul class="sidebar-menu">
+          <li><button class="active" data-file="site-data.json" onclick="showEditor('site-data.json')">
+            📄 site-data.json
+          </button></li>
+          <li><button data-file="portfolio.json" onclick="showEditor('portfolio.json')">
+            🎨 portfolio.json
+          </button></li>
+          <li><button data-file="stats.json" onclick="showEditor('stats.json')">
+            📊 stats.json
+          </button></li>
+        </ul>
+
+        <div style="margin-top: 30px; padding: 20px; background: #f0f9ff; border-radius: 12px;">
+          <h4 style="color: #00C4CC; margin-bottom: 10px; font-size: 0.95rem;">⚙️ GitHub Config</h4>
+          <p style="font-size: 0.8rem; color: #6B7280; line-height: 1.6;">
+            افتح ملف <code style="background: #e0f2fe; padding: 2px 6px; border-radius: 4px;">js/dashboard.js</code> وعدل:
+          </p>
+          <ul style="font-size: 0.8rem; color: #6B7280; margin-top: 10px; padding-right: 15px; line-height: 1.8;">
+            <li>owner: اسم المستخدم</li>
+            <li>repo: اسم المستودع</li>
+            <li>token: التوكن</li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Main Editor -->
+      <main class="dashboard-main">
+        <!-- Editor: site-data.json -->
+        <div id="editor-site-data" class="editor-section active">
+          <h3>📄 site-data.json - بيانات الموقع الرئيسية</h3>
+          <textarea class="json-editor" spellcheck="false"></textarea>
+          <div class="editor-actions">
+            <button class="save-btn">💾 حفظ التغييرات</button>
+            <button class="reset-btn">↩️ إعادة تعيين</button>
+          </div>
+          <div class="status-msg"></div>
+        </div>
+
+        <!-- Editor: portfolio.json -->
+        <div id="editor-portfolio" class="editor-section">
+          <h3>🎨 portfolio.json - أعمال الشركة</h3>
+          <textarea class="json-editor" spellcheck="false"></textarea>
+          <div class="editor-actions">
+            <button class="save-btn">💾 حفظ التغييرات</button>
+            <button class="reset-btn">↩️ إعادة تعيين</button>
+          </div>
+          <div class="status-msg"></div>
+        </div>
+
+        <!-- Editor: stats.json -->
+        <div id="editor-stats" class="editor-section">
+          <h3>📊 stats.json - الإحصائيات</h3>
+          <textarea class="json-editor" spellcheck="false"></textarea>
+          <div class="editor-actions">
+            <button class="save-btn">💾 حفظ التغييرات</button>
+            <button class="reset-btn">↩️ إعادة تعيين</button>
+          </div>
+          <div class="status-msg"></div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

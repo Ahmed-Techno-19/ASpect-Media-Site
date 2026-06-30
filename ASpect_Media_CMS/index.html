@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASpect Media | Content Marketing & Advertising</title>
+  <meta name="description" content="ASpect Media - شركة متخصصة في التسويق بالمحتوى، الدعاية والإعلام، وصناعة المحتوى الفعال والمؤثر">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="navbar">
+    <a href="#home" class="logo">
+      <div class="logo-icon">AM</div>
+      <span class="logo-text">AS<span>pect</span> Media</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#home" class="active">الرئيسية</a></li>
+      <li><a href="#services">خدماتنا</a></li>
+      <li><a href="#contact">تواصل معنا</a></li>
+      <li><a href="#apply" class="nav-cta">احجز خدمتك</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="lang-toggle" onclick="toggleLanguage()">EN</button>
+      <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-logo">AM</div>
+      <h1>ASpect Media</h1>
+      <p class="subtitle">نحول أفكارك إلى محتوى يُحدث صدى</p>
+      <a href="#services" class="hero-cta">اكتشف خدماتنا <span>→</span></a>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT SECTION
+       ============================================ -->
+  <section class="section about-section">
+    <div class="section-header">
+      <h2>من <span>نحن</span></h2>
+    </div>
+    <div class="about-content">
+      <p class="about-text">ASpect Media هي شركة ناشئة متخصصة في التسويق بالمحتوى، الدعاية والإعلام، وصناعة المحتوى الفعال والمؤثر. نساعد العلامات التجارية في بناء حضور رقمي قوي من خلال محتوى يجذب، يؤثر، ويحول.</p>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SERVICES SECTION
+       ============================================ -->
+  <section id="services" class="section services-section">
+    <div class="section-header">
+      <h2>خدمات<span>نا</span></h2>
+      <p>حلول متكاملة لبناء علامتك التجارية الرقمية</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-in stagger-1">
+        <span class="service-icon">📢</span>
+        <h3>التسويق بالمحتوى</h3>
+        <p>استراتيجيات محتوى مدروسة تبني ثقة جمهورك وتزيد من وعيه بعلامتك التجارية عبر منصات متعددة.</p>
+      </div>
+      <div class="service-card fade-in stagger-2">
+        <span class="service-icon">📺</span>
+        <h3>الدعاية والإعلام والإعلان</h3>
+        <p>حملات إعلانية مبتكرة على وسائل التواصل الاجتماعي والمنصات الرقمية تصل إلى جمهورك المستهدف بدقة.</p>
+      </div>
+      <div class="service-card fade-in stagger-3">
+        <span class="service-icon">✨</span>
+        <h3>صناعة المحتوى الفعال والمؤثر</h3>
+        <p>محتوى بصري ونصي وجذاب يُبرز رسالتك ويحفز تفاعل الجمهور مع علامتك التجارية.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       STATS SECTION
+       ============================================ -->
+  <section class="stats-section">
+    <div class="stats-grid">
+      <div class="stat-item fade-in stagger-1">
+        <div class="stat-value">0+</div>
+        <div class="stat-label">عميل سعيد</div>
+      </div>
+      <div class="stat-item fade-in stagger-2">
+        <div class="stat-value">0+</div>
+        <div class="stat-label">مشروع منجز</div>
+      </div>
+      <div class="stat-item fade-in stagger-3">
+        <div class="stat-value">3</div>
+        <div class="stat-label">خدمة متخصصة</div>
+      </div>
+      <div class="stat-item fade-in stagger-4">
+        <div class="stat-value">100%</div>
+        <div class="stat-label">شغف وإبداع</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       ============================================ -->
+  <section id="contact" class="section contact-section">
+    <div class="section-header">
+      <h2>تواصل <span>معنا</span></h2>
+      <p>نحن هنا لمساعدتك. تواصل معنا الآن</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item contact-email">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>البريد الإلكتروني</h4>
+            <a href="mailto:mediaaspect0@gmail.com">mediaaspect0@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item contact-phone">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>الهاتف</h4>
+            <a href="tel:+201033042943">+201033042943</a>
+          </div>
+        </div>
+        <div class="contact-item contact-whatsapp">
+          <div class="contact-icon">💬</div>
+          <div>
+            <h4>واتساب</h4>
+            <a href="https://wa.me/201033042943" target="_blank">+201033042943</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <form id="contact-form" action="https://formspree.io/f/mqevljed" method="POST">
+          <div class="form-group">
+            <label for="contact-name">الاسم</label>
+            <input type="text" id="contact-name" name="name" required placeholder="أدخل اسمك">
+          </div>
+          <div class="form-group">
+            <label for="contact-email">البريد الإلكتروني</label>
+            <input type="email" id="contact-email" name="email" required placeholder="example@email.com">
+          </div>
+          <div class="form-group">
+            <label for="contact-message">رسالتك</label>
+            <textarea id="contact-message" name="message" required placeholder="اكتب رسالتك هنا..."></textarea>
+          </div>
+          <button type="submit" class="submit-btn">إرسال</button>
+          <div class="success-message">
+            <div class="icon">✅</div>
+            <h3>تم الإرسال بنجاح!</h3>
+            <p>سنتواصل معك في أقرب وقت</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       APPLY / BOOKING SECTION
+       ============================================ -->
+  <section id="apply" class="section apply-section">
+    <div class="section-header">
+      <h2>احجز <span>خدمتك</span></h2>
+      <p>املأ النموذج وسنتواصل معك في أقرب وقت</p>
+    </div>
+    <div class="apply-form-wrapper">
+      <form id="apply-form" action="https://formspree.io/f/mqevljed" method="POST">
+        <div class="form-group">
+          <label for="apply-name">الاسم الكامل</label>
+          <input type="text" id="apply-name" name="name" required placeholder="أدخل اسمك الكامل">
+        </div>
+        <div class="form-group">
+          <label for="apply-email">البريد الإلكتروني</label>
+          <input type="email" id="apply-email" name="email" required placeholder="example@email.com">
+        </div>
+        <div class="form-group">
+          <label for="apply-phone">رقم الهاتف</label>
+          <input type="tel" id="apply-phone" name="phone" required placeholder="+20 10 330 42943">
+        </div>
+        <div class="form-group">
+          <label for="apply-service">الخدمة المطلوبة</label>
+          <select id="apply-service" name="service" required>
+            <option value="التسويق بالمحتوى">التسويق بالمحتوى</option>
+            <option value="الدعاية والإعلام والإعلان">الدعاية والإعلام والإعلان</option>
+            <option value="صناعة المحتوى الفعال والمؤثر">صناعة المحتوى الفعال والمؤثر</option>
+            <option value="خدمة مخصصة">خدمة مخصصة</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="apply-details">تفاصيل الطلب</label>
+          <textarea id="apply-details" name="details" required placeholder="صف لنا ما تحتاجه بالتفصيل..."></textarea>
+        </div>
+        <button type="submit" class="submit-btn">إرسال الطلب</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo-text">AS<span>pect</span> Media</div>
+        <p>نصنع المحتوى الذي يُحدث الفرق. نحن هنا لمساعدتك في بناء علامتك التجارية الرقمية بأفضل الطرق المبتكرة.</p>
+        <div class="footer-social">
+          <a href="mailto:mediaaspect0@gmail.com" class="social-link" title="Email">✉️</a>
+          <a href="tel:+201033042943" class="social-link" title="Phone">📞</a>
+          <a href="https://wa.me/201033042943" class="social-link" title="WhatsApp" target="_blank">💬</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+          <li><a href="#apply">احجز خدمتك</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>تواصل معنا</h4>
+        <ul>
+          <li><a href="mailto:mediaaspect0@gmail.com" class="footer-email">mediaaspect0@gmail.com</a></li>
+          <li><a href="tel:+201033042943" class="footer-phone">+201033042943</a></li>
+          <li><a href="https://wa.me/201033042943" class="footer-whatsapp" target="_blank">واتساب</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      جميع الحقوق محفوظة © 2026 ASpect Media
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

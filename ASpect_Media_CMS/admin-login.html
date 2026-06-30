@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASpect Media - Admin Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="login-page">
+    <div class="login-card">
+      <div class="logo-icon">AM</div>
+      <h2>لوحة التحكم</h2>
+      <p>تسجيل الدخول إلى ASpect Media</p>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label for="username">اسم المستخدم</label>
+          <input type="text" id="username" required placeholder="admin">
+        </div>
+        <div class="form-group">
+          <label for="password">كلمة المرور</label>
+          <input type="password" id="password" required placeholder="••••••">
+        </div>
+        <button type="submit" class="submit-btn">تسجيل الدخول</button>
+        <div class="error-msg"></div>
+      </form>
+
+      <p style="margin-top: 25px; font-size: 0.85rem; color: #6B7280;">
+        <a href="index.html" style="color: #00C4CC; text-decoration: none;">← العودة للموقع</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
